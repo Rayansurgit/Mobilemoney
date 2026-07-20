@@ -97,7 +97,7 @@ class AdminController extends BaseController{
 
     public function creerOperateur()
     {
-        if (!session()->get('isAdminLoggedIn')) {
+            if (!session()->get('isAdminLoggedIn')) {
             return redirect()->to('admin/login');
         }
 

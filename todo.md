@@ -1,10 +1,11 @@
-# Mobile Money
+# ETU004073 RAHOLISON Rayan
+# Mobile Money 
 
 ## V1 :
 
 ### Initialiser CI4 (ok)
 
-### Créer la base de donnée
+### Créer la base de donnée(ok)
 
     -base.sql:
         -Operateur:
@@ -45,13 +46,38 @@
             -montant_final
             -date
 
-### Créer les models
+### Créer les models(ok)
     -Operateur.php
     -Client.php
     -Transaction.php
     -Type.php
     -Configuration.php
+    -Admin.php
 
-### Routage
-    -/ : AuthController: index() 
-    -/Admin/dashboard
+### Routage(ok)
+    -/, AuthController::login
+    -admin/login, AdminController::attemptLogin
+    -admin/logout, AdminController::logout
+
+    -dashboard, AdminController::index
+    -clients, AdminController::clients
+    -config, ConfigController::index
+    -configuration, AdminController::config
+    -configuration/ajouter-operateur, AdminController::creerOperateur
+
+    -client/login, ClientAuthController::index
+    -client/login, ClientAuthController::attemptLogin
+    -client/logout, ClientAuthController::logout
+
+    -dashboard, ClientController::index
+    -operation/(:segment), ClientController::nouvelleOperation/$1
+
+    -transaction/executer, TransactionController::executer
+
+### Creer Controllers(ok)
+
+    -ClientAutheController(login,inscription)
+    -AdminAutheController(login,inscription)
+    -AdminController(dashboard,situationClient)
+    -ClientController(dashboard)
+    -TransactionController(logique metier)

@@ -6,12 +6,10 @@ use CodeIgniter\Router\RouteCollection;
  * @var RouteCollection $routes
  */
 
-$routes->get('/', function() {
-    return "<h1>Bienvenue sur M-Money</h1><a href='".base_url('admin/login')."'>Espace Admin</a> | <a href='".base_url('client/login')."'>Espace Client</a>";
-});
+
 
 //Admin
-$routes->get('admin/login', 'AuthController::login');
+$routes->get('/', 'AuthController::login');
 $routes->post('admin/login', 'AdminController::attemptLogin');
 $routes->get('admin/logout', 'AdminController::logout');
 
@@ -26,7 +24,7 @@ $routes->group('admin', function($routes) {
 
 //Client
 
-$$routes->get('client/login', 'ClientAuthController::login');
+$routes->get('client/login', 'ClientAuthController::index');
 $routes->post('client/login', 'ClientAuthController::attemptLogin');
 $routes->get('client/logout', 'ClientAuthController::logout');
 
