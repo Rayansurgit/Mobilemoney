@@ -12,11 +12,6 @@ use App\Models\Admin;
 class AdminController extends BaseController{
 
     public function login(){
-
-        if (session()->get('isAdminLoggedIn')) {
-            return redirect()->to('admin/dashboard');
-        }
-
         return view('admin/login');
     }
 
@@ -69,10 +64,9 @@ class AdminController extends BaseController{
                 'isAdminLoggedIn' => true
             ]);
 
-            return redirect()->to('admin/dashboard')->with('success', 'Bienvenue sur votre espace de gestion !');
+            return redirect()->to(base_url('admin/dashboard'))->with('success', 'Bienvenue sur votre espace de gestion !');
         } else {
-            return redirect()->to('admin/login')->with('error', 'Identifiant ou mot de passe incorrect.');
-        }
+            return redirect()->to(base_url('admin/login'))->with('error', 'Identifiant ou mot de passe incorrect.');        }
     }
 
     public function logout()
@@ -101,7 +95,7 @@ class AdminController extends BaseController{
             return redirect()->to('admin/login');
         }
 
-        $operateurModel = new OperateurModel();
+        $operateurModel = new Operateur();
 
         $prefixesNettoyes = str_replace(' ', '', $this->request->getPost('prefixes'));
 
@@ -116,4 +110,19 @@ class AdminController extends BaseController{
             return redirect()->to('admin/configuration')->with('error', 'Échec de l\'enregistrement de l\'opérateur.');
         }
     }
+
+public function situationClients()
+{
+    if (!session()->get('isAdminLoggedIn')) {
+        return redirect()->to(base_url('admin/login'));
+    }
+
+    $db = \Config\Database::connect();
+
+    $clients = $db->table('v_situation_comptes_clients')
+                  ->get()
+                  ->getResultArray();
+
+    return view('admin/situation_clients', ['clients' => $clients]);
+}
 }

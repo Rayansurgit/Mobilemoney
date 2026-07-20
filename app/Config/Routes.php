@@ -9,7 +9,7 @@ use CodeIgniter\Router\RouteCollection;
 
 
 //Admin
-$routes->get('/', 'AuthController::login');
+$routes->get('/', 'AdminController::login');
 $routes->post('admin/login', 'AdminController::attemptLogin');
 $routes->get('admin/logout', 'AdminController::logout');
 
@@ -21,6 +21,8 @@ $routes->group('admin', function($routes) {
     $routes->get('configuration', 'AdminController::config');     
     $routes->post('configuration/ajouter-operateur', 'AdminController::creerOperateur');       // Gestion des tarifs/préfixes
 });
+
+$routes->get('admin/situation-clients', 'AdminController::situationClients');
 
 //Client
 
