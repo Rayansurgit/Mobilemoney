@@ -11,7 +11,7 @@
 </head>
 <body class="bg-dark">
 
-<div class="container mobile-frame">
+<div class="container mobile-frame"> 
     <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
         <div class="card-body p-5 text-center bg-white">
             <span class="fs-1">💸</span>
