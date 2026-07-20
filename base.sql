@@ -42,7 +42,8 @@ CREATE TABLE `client` (
     `id` INTEGER PRIMARY KEY AUTOINCREMENT,
     `nom` TEXT NOT NULL,
     `prenom` TEXT NOT NULL,
-    `numero` TEXT NOT NULL UNIQUE,            -- Numéro unique (ex: '0341122233')
+    `numero` TEXT NOT NULL UNIQUE, 
+    'password' TEXT NOT NULL UNIQUE,   -- Numéro unique (ex: '0341122233')
     `solde` REAL DEFAULT 0.00,                -- Solde actuel du compte
     `date_creation` DATETIME DEFAULT CURRENT_TIMESTAMP
 );
@@ -60,6 +61,12 @@ CREATE TABLE `transaction` (
     FOREIGN KEY (`id_operateur`) REFERENCES `operateur`(`id`),
     FOREIGN KEY (`id_type`) REFERENCES `type`(`id`),
     FOREIGN KEY (`id_client`) REFERENCES `client`(`id`)
+);
+
+CREATE TABLE `admin` (
+    `id` INTEGER PRIMARY KEY AUTOINCREMENT,
+    `username` TEXT NOT NULL UNIQUE,
+    `password` TEXT NOT NULL
 );
 
 -- Vue 1 : Situation gain via les différents frais (Retrait et Transfert uniquement)
@@ -88,6 +95,8 @@ SELECT
 FROM `client`;
 
 -- 4. INSERTION DES DONNÉES 
+
+INSERT INTO `admin` (`username`, `password`) VALUES ('admin', '1234');
 
 -- Données des Types
 INSERT INTO `type` (`libelle`, `description`) VALUES 

@@ -10,7 +10,7 @@ class ClientModel extends Model
     protected $primaryKey       = 'id';
     protected $useAutoIncrement = true;
     protected $returnType       = 'array';
-    protected $allowedFields    = ['nom', 'prenom', 'numero', 'solde'];
+    protected $allowedFields    = ['nom', 'prenom', 'numero', 'solde', 'password'];
     protected $useTimestamps    = false;
 
         public function getSituationClients(): array
