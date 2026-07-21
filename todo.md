@@ -81,3 +81,6 @@
     -AdminController(dashboard,situationClient)
     -ClientController(dashboard)
     -TransactionController(logique metier)
+
+
+    epargne:chaque client choisit un pourcentage à epargner, oh 20% epargner, s'il y a des transferts qui viennent 

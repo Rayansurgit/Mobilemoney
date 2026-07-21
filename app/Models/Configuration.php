@@ -4,7 +4,7 @@ namespace App\Models;
 
 use CodeIgniter\Model;
 
-class ConfigurationModel extends Model
+class Configuration extends Model
 {
     protected $table            = 'configuration';
     protected $primaryKey       = 'id';
@@ -22,5 +22,17 @@ class ConfigurationModel extends Model
                         ->orWhere('max IS NULL')
                     ->groupEnd()
                     ->first();
+    }
+
+    public function getBaremesDetaille(): array
+    {
+        return $this->select('
+                        configuration.*, 
+                        operateur.nom AS operateur_nom, 
+                        type_operation.libelle AS operation_libelle
+                    ')
+                    ->join('operateur', 'operateur.id = configuration.id_operateur', 'left')
+                    ->join('type_operation', 'type_operation.id = configuration.id_type', 'left')
+                    ->findAll();
     }
 }

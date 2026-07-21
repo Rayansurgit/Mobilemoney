@@ -16,7 +16,7 @@
     <div class="bg-primary text-white p-4 rounded-bottom-4 shadow-sm text-center">
         <div class="d-flex justify-content-between align-items-center mb-3">
             <span class="fw-bold small opacity-75">Compte : <?= esc($client['numero']) ?></span>
-            <a href="<?= base_url('client/logout') ?>" class="text-white text-decoration-none small opacity-75">Quitter</a>
+            <a href="<?= base_url('client/epargne') ?>" class="text-white text-decoration-none small opacity-75">Determiner votre epargne</a>
         </div>
         <p class="mb-1 text-uppercase small tracking-wide opacity-70">Solde disponible</p>
         <h1 class="fw-bold mb-0"><?= number_format($client['solde'], 2, ',', ' ') ?> <span class="fs-5">Ar</span></h1>
@@ -26,22 +26,10 @@
         <h6 class="text-secondary fw-bold mb-3">Opérations rapides</h6>
         <div class="row g-3 text-center">
             <div class="col-4">
-                <a href="<?= base_url('client/operation/depot') ?>" class="card border-0 bg-light p-3 text-decoration-none text-dark rounded-3 shadow-xs">
-                    <span class="fs-3 mb-1">📥</span>
-                    <span class="small fw-bold">Dépôt</span>
+                <a href="<?= base_url('client/operation_form') ?>" class="card border-0 bg-light p-3 text-decoration-none text-dark rounded-3 shadow-xs">
+                    <span class="small fw-bold">Faire une transacton</span>
                 </a>
             </div>
-            <div class="col-4">
-                <a href="<?= base_url('client/operation/retrait') ?>" class="card border-0 bg-light p-3 text-decoration-none text-dark rounded-3 shadow-xs">
-                    <span class="fs-3 mb-1">📤</span>
-                    <span class="small fw-bold">Retrait</span>
-                </a>
-            </div>
-            <div class="col-4">
-                <a href="<?= base_url('client/operation/transfert') ?>" class="card border-0 bg-light p-3 text-decoration-none text-dark rounded-3 shadow-xs">
-                    <span class="fs-3 mb-1">💸</span>
-                    <span class="small fw-bold">Transfert</span>
-                </a>
             </div>
         </div>
     </div>

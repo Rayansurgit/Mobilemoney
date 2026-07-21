@@ -12,9 +12,6 @@ class TransactionController extends BaseController
 {
     public function executer()
     {
-        if (!session()->get('isClientLoggedIn')) {
-            return redirect()->to('client/login');
-        }
 
         $db = \Config\Database::connect();
         $transactionModel = new Transaction();

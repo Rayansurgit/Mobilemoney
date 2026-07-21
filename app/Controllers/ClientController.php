@@ -40,5 +40,12 @@ class ClientController extends BaseController
         return view('client/operation_form', $data);
     }
 
-    
+    public function operation(){
+        return view('client/operation_form');
+    }
+
+    public function epargne(){
+        return view('client/epargne');
+    }
+
 }

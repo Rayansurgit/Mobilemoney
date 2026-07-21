@@ -1,0 +1,599 @@
+DEBUG - 2026-07-21 05:46:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-21 05:46:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-07-21 05:46:45 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:111
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(111): SQLite3->__construct()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#5 /home/lan/Documents/web/Mobilemoney/system/Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+#6 /home/lan/Documents/web/Mobilemoney/system/BaseModel.php(714): CodeIgniter\Model->doFirst()
+#7 /home/lan/Documents/web/Mobilemoney/app/Models/Admin.php(18): CodeIgniter\BaseModel->first()
+#8 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(58): App\Models\Admin->verification()
+#9 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->attemptLogin()
+#10 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#11 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#12 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#13 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#14 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:118
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/lan/Documents/web/Mobilemoney/system/Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/lan/Documents/web/Mobilemoney/system/BaseModel.php(714): CodeIgniter\Model->doFirst()
+#6 /home/lan/Documents/web/Mobilemoney/app/Models/Admin.php(18): CodeIgniter\BaseModel->first()
+#7 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(58): App\Models\Admin->verification()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->attemptLogin()
+#9 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#10 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#11 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#12 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#13 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#14 {main}
+CRITICAL - 2026-07-21 05:46:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: POST, Route: admin/login]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 4 SYSTEMPATH/Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH/BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 6 APPPATH/Models/Admin.php(18): CodeIgniter\BaseModel->first()
+ 7 APPPATH/Controllers/AdminController.php(58): App\Models\Admin->verification()
+ 8 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->attemptLogin()
+ 9 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+DEBUG - 2026-07-21 05:49:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-21 05:49:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-07-21 05:49:53 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:111
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(111): SQLite3->__construct()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#5 /home/lan/Documents/web/Mobilemoney/system/Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+#6 /home/lan/Documents/web/Mobilemoney/system/BaseModel.php(714): CodeIgniter\Model->doFirst()
+#7 /home/lan/Documents/web/Mobilemoney/app/Models/Admin.php(18): CodeIgniter\BaseModel->first()
+#8 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(58): App\Models\Admin->verification()
+#9 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->attemptLogin()
+#10 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#11 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#12 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#13 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#14 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:118
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/lan/Documents/web/Mobilemoney/system/Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/lan/Documents/web/Mobilemoney/system/BaseModel.php(714): CodeIgniter\Model->doFirst()
+#6 /home/lan/Documents/web/Mobilemoney/app/Models/Admin.php(18): CodeIgniter\BaseModel->first()
+#7 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(58): App\Models\Admin->verification()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->attemptLogin()
+#9 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#10 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#11 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#12 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#13 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#14 {main}
+CRITICAL - 2026-07-21 05:49:53 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: POST, Route: admin/login]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 4 SYSTEMPATH/Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH/BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 6 APPPATH/Models/Admin.php(18): CodeIgniter\BaseModel->first()
+ 7 APPPATH/Controllers/AdminController.php(58): App\Models\Admin->verification()
+ 8 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->attemptLogin()
+ 9 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+DEBUG - 2026-07-21 05:51:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-21 05:51:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-07-21 05:51:51 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:111
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(111): SQLite3->__construct()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#5 /home/lan/Documents/web/Mobilemoney/system/Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+#6 /home/lan/Documents/web/Mobilemoney/system/BaseModel.php(714): CodeIgniter\Model->doFirst()
+#7 /home/lan/Documents/web/Mobilemoney/app/Models/Admin.php(18): CodeIgniter\BaseModel->first()
+#8 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(58): App\Models\Admin->verification()
+#9 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->attemptLogin()
+#10 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#11 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#12 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#13 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#14 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:118
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/lan/Documents/web/Mobilemoney/system/Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/lan/Documents/web/Mobilemoney/system/BaseModel.php(714): CodeIgniter\Model->doFirst()
+#6 /home/lan/Documents/web/Mobilemoney/app/Models/Admin.php(18): CodeIgniter\BaseModel->first()
+#7 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(58): App\Models\Admin->verification()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->attemptLogin()
+#9 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#10 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#11 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#12 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#13 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#14 {main}
+CRITICAL - 2026-07-21 05:51:51 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: POST, Route: admin/login]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 4 SYSTEMPATH/Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH/BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 6 APPPATH/Models/Admin.php(18): CodeIgniter\BaseModel->first()
+ 7 APPPATH/Controllers/AdminController.php(58): App\Models\Admin->verification()
+ 8 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->attemptLogin()
+ 9 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-07-21 06:01:27 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:111
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(111): SQLite3->__construct()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#5 /home/lan/Documents/web/Mobilemoney/app/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+#6 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+#7 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->index()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:118
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/lan/Documents/web/Mobilemoney/app/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+#6 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->index()
+#7 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-07-21 06:01:27 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: GET, Route: /]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-07-21 06:01:31 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:111
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(111): SQLite3->__construct()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#5 /home/lan/Documents/web/Mobilemoney/app/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+#6 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+#7 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->index()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:118
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/lan/Documents/web/Mobilemoney/app/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+#6 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->index()
+#7 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-07-21 06:01:31 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: GET, Route: /]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-07-21 06:01:31 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:111
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(111): SQLite3->__construct()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#5 /home/lan/Documents/web/Mobilemoney/app/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+#6 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+#7 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->index()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:118
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/lan/Documents/web/Mobilemoney/app/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+#6 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->index()
+#7 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-07-21 06:01:31 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: GET, Route: /]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-07-21 06:01:32 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:111
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(111): SQLite3->__construct()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#5 /home/lan/Documents/web/Mobilemoney/app/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+#6 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+#7 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->index()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:118
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/lan/Documents/web/Mobilemoney/app/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+#6 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->index()
+#7 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-07-21 06:01:32 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: GET, Route: /]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-07-21 06:01:33 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:111
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(111): SQLite3->__construct()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#5 /home/lan/Documents/web/Mobilemoney/app/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+#6 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+#7 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->index()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:118
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/lan/Documents/web/Mobilemoney/app/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+#6 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->index()
+#7 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-07-21 06:01:33 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: GET, Route: /]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-07-21 06:01:33 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:111
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(111): SQLite3->__construct()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#5 /home/lan/Documents/web/Mobilemoney/app/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+#6 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+#7 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->index()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:118
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/lan/Documents/web/Mobilemoney/app/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+#6 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->index()
+#7 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-07-21 06:01:33 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: GET, Route: /]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-07-21 06:01:40 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:111
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(111): SQLite3->__construct()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#5 /home/lan/Documents/web/Mobilemoney/app/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+#6 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+#7 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->index()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php:118
+Stack trace:
+#0 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /home/lan/Documents/web/Mobilemoney/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/lan/Documents/web/Mobilemoney/system/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /home/lan/Documents/web/Mobilemoney/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/lan/Documents/web/Mobilemoney/app/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/lan/Documents/web/Mobilemoney/app/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+#6 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(951): App\Controllers\AdminController->index()
+#7 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/lan/Documents/web/Mobilemoney/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/lan/Documents/web/Mobilemoney/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/lan/Documents/web/Mobilemoney/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/lan/Documents/web/Mobilemoney/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-07-21 06:01:40 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: GET, Route: /]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH/Models/Transaction.php(21): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH/Controllers/AdminController.php(25): App\Models\Transaction->getSituationGains()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+DEBUG - 2026-07-21 06:04:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-21 06:04:32 --> ErrorException: Undefined array key "operateur_nom"
+[Method: GET, Route: admin/configuration]
+in APPPATH/Views/admin/configuration.php on line 70.
+ 1 APPPATH/Views/admin/configuration.php(70): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(240): include('/home/lan/Documents/web/Mobilemoney/app/Views/admin/configuration.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/AdminController.php(83): view()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->config()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+DEBUG - 2026-07-21 06:05:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-21 06:05:13 --> ErrorException: Undefined array key "operateur_nom"
+[Method: GET, Route: admin/configuration]
+in APPPATH/Views/admin/configuration.php on line 70.
+ 1 APPPATH/Views/admin/configuration.php(70): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(240): include('/home/lan/Documents/web/Mobilemoney/app/Views/admin/configuration.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/AdminController.php(83): view()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->config()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+DEBUG - 2026-07-21 06:05:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-21 06:05:15 --> ErrorException: Undefined array key "operateur_nom"
+[Method: GET, Route: admin/configuration]
+in APPPATH/Views/admin/configuration.php on line 70.
+ 1 APPPATH/Views/admin/configuration.php(70): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(240): include('/home/lan/Documents/web/Mobilemoney/app/Views/admin/configuration.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/AdminController.php(83): view()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->config()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+DEBUG - 2026-07-21 06:38:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-21 06:38:50 --> ErrorException: Undefined array key "operateur_nom"
+[Method: GET, Route: admin/configuration]
+in APPPATH/Views/admin/configuration.php on line 70.
+ 1 APPPATH/Views/admin/configuration.php(70): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(240): include('/home/lan/Documents/web/Mobilemoney/app/Views/admin/configuration.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/AdminController.php(83): view()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->config()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+DEBUG - 2026-07-21 06:38:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-21 06:38:52 --> ErrorException: Undefined array key "operateur_nom"
+[Method: GET, Route: admin/configuration]
+in APPPATH/Views/admin/configuration.php on line 70.
+ 1 APPPATH/Views/admin/configuration.php(70): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(240): include('/home/lan/Documents/web/Mobilemoney/app/Views/admin/configuration.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/AdminController.php(83): view()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->config()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+DEBUG - 2026-07-21 06:38:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-21 06:38:52 --> ErrorException: Undefined array key "operateur_nom"
+[Method: GET, Route: admin/configuration]
+in APPPATH/Views/admin/configuration.php on line 70.
+ 1 APPPATH/Views/admin/configuration.php(70): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(240): include('/home/lan/Documents/web/Mobilemoney/app/Views/admin/configuration.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/AdminController.php(83): view()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->config()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+DEBUG - 2026-07-21 06:39:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-21 06:39:00 --> ErrorException: Undefined array key "operateur_nom"
+[Method: GET, Route: admin/configuration]
+in APPPATH/Views/admin/configuration.php on line 70.
+ 1 APPPATH/Views/admin/configuration.php(70): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(240): include('/home/lan/Documents/web/Mobilemoney/app/Views/admin/configuration.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/AdminController.php(83): view()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\AdminController->config()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()

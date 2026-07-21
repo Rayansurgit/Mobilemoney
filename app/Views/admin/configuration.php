@@ -69,10 +69,10 @@
                                 <tr>
                                     <td class="ps-4 fw-bold"><?= esc($b['operateur_nom']) ?></td>
                                     <td><?= esc($b['operation_libelle']) ?></td>
-                                    <td><?= number_format($b['montant_min'], 0, ',', ' ') ?> Ar</td>
-                                    <td><?= $b['montant_max'] ? number_format($b['max'], 0, ',', ' ') . ' Ar' : '∞' ?></td>
+                                    <td><?= number_format($b['min'], 0, ',', ' ') ?> Ar</td>
+                                    <td><?= $b['max'] ? number_format($b['max'], 0, ',', ' ') . ' Ar' : '∞' ?></td>
                                     <td class="text-end fw-bold text-danger pe-4">
-                                        <?= esc($b['valeur_frais']) ?> <?= $b['type_frais'] === 'POURCENTAGE' ? '%' : 'Ar' ?>
+                                        <?= esc($b['frais']) ?> <?= $b['type_frais'] === 'POURCENTAGE' ? '%' : 'Ar' ?>
                                     </td>
                                 </tr>
                                 <?php endforeach; ?>

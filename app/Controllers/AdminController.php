@@ -17,9 +17,6 @@ class AdminController extends BaseController{
 
     public function index(){
 
-        if (!session()->get('isAdminLoggedIn')) {
-            return redirect()->to('admin/login')->with('error', 'Veuillez vous connecter.');
-        }
 
         $transactionModel = new Transaction();
         
@@ -33,9 +30,6 @@ class AdminController extends BaseController{
 
     public function clients(){
 
-        if (!session()->get('isAdminLoggedIn')) {
-            return redirect()->to('admin/login')->with('error', 'Veuillez vous connecter.');
-        }
 
         $clientModel = new Client();
 
@@ -91,10 +85,6 @@ class AdminController extends BaseController{
 
     public function creerOperateur()
     {
-            if (!session()->get('isAdminLoggedIn')) {
-            return redirect()->to('admin/login');
-        }
-
         $operateurModel = new Operateur();
 
         $prefixesNettoyes = str_replace(' ', '', $this->request->getPost('prefixes'));
@@ -113,9 +103,6 @@ class AdminController extends BaseController{
 
 public function situationClients()
 {
-    if (!session()->get('isAdminLoggedIn')) {
-        return redirect()->to(base_url('admin/login'));
-    }
 
     $db = \Config\Database::connect();
 

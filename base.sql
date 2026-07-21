@@ -47,7 +47,7 @@ CREATE TABLE `client` (
     `prenom` TEXT NOT NULL,
     `numero` TEXT NOT NULL UNIQUE, 
     `password` TEXT NULL,                   
-    `solde` REAL DEFAULT 0.00,
+    `epargne` INTEGER,
     `date_creation` DATETIME DEFAULT CURRENT_TIMESTAMP
 );
 

@@ -14,7 +14,7 @@
         <a class="navbar-brand fw-bold text-info" href="#">📊 M-Money Admin</a>
         <div class="d-flex">
             <a href="<?= base_url('admin/configuration') ?>" class="btn btn-outline-light btn-sm me-2">⚙️ Configuration</a>
-            <a href="<?= base_url('admin/logout') ?>" class="btn btn-danger btn-sm">Déconnexion</a>
+            <!-- <a href="<?= base_url('admin/logout') ?>" class="btn btn-danger btn-sm">Déconnexion</a> -->
         </div>
     </div>
 </nav>

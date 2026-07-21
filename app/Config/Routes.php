@@ -9,9 +9,9 @@ use CodeIgniter\Router\RouteCollection;
 
 
 //Admin
-$routes->get('/', 'AdminController::login');
-$routes->post('admin/login', 'AdminController::attemptLogin');
-$routes->get('admin/logout', 'AdminController::logout');
+$routes->get('/', 'AdminController::index');
+// $routes->post('admin/login', 'AdminController::attemptLogin');
+// $routes->get('admin/logout', 'AdminController::logout');
 
 // interface d'administration
 $routes->group('admin', function($routes) {
@@ -26,13 +26,15 @@ $routes->get('admin/situation-clients', 'AdminController::situationClients');
 
 //Client
 
-$routes->get('client/login', 'ClientAuthController::index');
-$routes->post('client/login', 'ClientAuthController::attemptLogin');
-$routes->get('client/logout', 'ClientAuthController::logout');
+// $routes->get('client/login', 'ClientAuthController::index');
+// $routes->post('client/login', 'ClientAuthController::attemptLogin');
+// $routes->get('client/logout', 'ClientAuthController::logout');
 
 $routes->group('client', function($routes) {
-    $routes->get('dashboard', 'ClientController::index');                       
+    $routes->get('dashboard', 'ClientController::index');
+    $routes->get('operation_form', 'ClientController::operation');
     $routes->get('operation/(:segment)', 'ClientController::nouvelleOperation/$1');
 });
 
 $routes->post('transaction/executer', 'TransactionController::executer');
+$routes->get('client/epargne', 'ClientController::epargne');

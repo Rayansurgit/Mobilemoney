@@ -4,7 +4,7 @@ namespace App\Models;
 
 use CodeIgniter\Model;
 
-class TypeModel extends Model
+class Type extends Model
 {
     protected $table            = 'type';
     protected $primaryKey       = 'id';
